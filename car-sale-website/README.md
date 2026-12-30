@@ -17,7 +17,9 @@ A responsive frontend demo for browsing and selling pre-owned cars.
 - Apache Maven
 
 ## Build
-Requirements: JDK and Maven.
+Requirements: JDK and Maven. The Maven descriptor is at the repository root (`pom.xml`), while the web application source remains in this folder.
+
+Run these commands from the repository root:
 
 ```bash
 mvn clean package
